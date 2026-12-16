@@ -31,7 +31,8 @@ On a real incident you often can't install tools on the box first. PowerShell is
 
 **1. Something new is listening.** I captured listening sockets before and after the compromise. One new line stood out: `0.0.0.0:4444`. Binding to every interface on a port with no Windows role is a red flag, and 4444 is the default for Metasploit payloads.
 
-![Listening ports after the implant started, new 0.0.0.0:4444 row highlighted](screenshots/fig-01-listeners.png)
+![Listening ports before: nothing on 4444](screenshots/fig-01-listeners-before.png)
+![Listening ports after: new 0.0.0.0:4444 row highlighted](screenshots/fig-02-listeners-after.png)
 
 **2. A process running from Temp.** Legitimate software rarely runs from a user's Temp folder, so I filtered every process by path:
 
