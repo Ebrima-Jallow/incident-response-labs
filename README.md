@@ -12,7 +12,7 @@ Every lab includes:
 
 | # | Lab | Platform | Techniques | Skills |
 | --- | --- | --- | --- | --- |
-| 01 | [Hunting three backdoors with nothing but PowerShell](01-powershell-live-investigation/) | Windows 10 | T1547.001, T1053.005, T1543.003, T1136.001, T1036, T1059.001, T1027.010 | Live triage, persistence hunting, baseline diffing, process ancestry, decoding encoded PowerShell |
+| 01 | [Hunting Backdoors on a Live Windows Host with PowerShell](01-powershell-live-investigation/) | Windows 10 | T1547.001, T1053.005, T1543.003, T1136.001, T1036, T1059.001, T1027.010 | Live triage, persistence hunting, baseline diffing, process ancestry, decoding encoded PowerShell |
 
 More labs are on the way.
 

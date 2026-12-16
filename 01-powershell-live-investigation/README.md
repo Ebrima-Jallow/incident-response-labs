@@ -1,4 +1,4 @@
-# Hunting three backdoors on a live Windows host with nothing but PowerShell
+# Hunting Backdoors on a Live Windows Host with PowerShell
 
 ![Windows](https://img.shields.io/badge/platform-Windows%2010-0078D6) ![PowerShell](https://img.shields.io/badge/tooling-PowerShell%205.1-5391FE) ![Focus](https://img.shields.io/badge/focus-live%20response-critical)
 
