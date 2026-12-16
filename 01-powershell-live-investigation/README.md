@@ -21,7 +21,7 @@ I investigated a Windows 10 lab host that had been seeded with malware, using on
 | Scenario | Based on a training lab from my SANS SEC504 studies, then rebuilt with my own harmless kit (in this folder) |
 | Evidence | Baseline lists of services, scheduled tasks, local users and listeners captured before compromise |
 
-> The screenshots come from two runs of the same scenario: the original training VM and my rebuild with the kit. That is why PIDs differ between some figures. Usernames, IPs and the user SID are blurred.
+> Screenshots come from two runs of the lab, so PIDs differ between some figures. IPs, usernames and the user SID are blurred.
 
 ## Why PowerShell for live response
 
