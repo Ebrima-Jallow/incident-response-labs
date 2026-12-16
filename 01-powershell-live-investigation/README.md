@@ -2,7 +2,7 @@
 
 ![Windows](https://img.shields.io/badge/platform-Windows%2010-0078D6) ![PowerShell](https://img.shields.io/badge/tooling-PowerShell%205.1-5391FE) ![Focus](https://img.shields.io/badge/focus-live%20response-critical)
 
-**Skills shown:** live-response triage · network-to-process pivoting · persistence hunting (Run keys, services, scheduled tasks, local accounts) · baseline differential analysis · process ancestry · decoding encoded PowerShell · containment, eradication and verification · ATT&CK mapping · detection engineering
+**Skills shown:** live-response triage · network-to-process pivoting · persistence hunting (Run keys, services, scheduled tasks, local accounts) · baseline differential analysis · process ancestry · decoding encoded PowerShell · containment, eradication and verification · ATT&CK mapping · detection ideas (Windows event IDs, Sysmon, one untested KQL hunt)
 
 **Reproduce it yourself:** [`kit/`](kit/) plants harmless stand-ins for every implant below, and [`RUNBOOK.md`](RUNBOOK.md) shows how to set the lab up.
 
