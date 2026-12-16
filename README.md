@@ -22,7 +22,7 @@ The kits are for disposable, snapshotted lab VMs only. They contain no malware: 
 
 ## About me
 
-**Ebrima Jallow**, IT support and sysadmin moving into SOC and incident response, Worcester, MA.
+**Ebrima Jallow**, SOC analyst focused on security monitoring and incident response. GIAC GCIH, GSEC and GFACT. Northern Virginia.
 [LinkedIn](https://www.linkedin.com/in/ebrima-jallow1/) · [GitHub](https://github.com/ebrima-jallow)
 
 ## License
