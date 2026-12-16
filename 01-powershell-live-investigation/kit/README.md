@@ -4,7 +4,7 @@ Hunt down three planted "backdoors" on a Windows VM using nothing but built-in P
 
 > **Disposable VM only.** These scripts create a service, a scheduled task, a local user, a Run key and files in `%TEMP%` and `C:\Windows`. Nothing here is malware: every stand-in only listens on `127.0.0.1` or sleeps, and nothing makes outbound connections. Take a snapshot first and run `teardown.ps1` (or revert) when you finish.
 
-Write-up of my own run: **[../README.md](../README.md)**. Step-by-step commands with screenshots: **[../RUNBOOK.md](../RUNBOOK.md)**.
+Write-up of my own run: **[../README.md](../README.md)**. Setup steps: **[../RUNBOOK.md](../RUNBOOK.md)**.
 
 ## What you need
 

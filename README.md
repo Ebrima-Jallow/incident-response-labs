@@ -6,7 +6,7 @@ Every lab includes:
 
 - **A case write-up** with annotated screenshots, timeline, IOC table, MITRE ATT&CK mapping, detection ideas and lessons learned
 - **A reproduction kit** of my own harmless scripts, so anyone can rebuild the scenario on a throwaway VM
-- **A runbook** with every command in order
+- **A setup runbook** to build the lab environment step by step
 
 ## Labs
 

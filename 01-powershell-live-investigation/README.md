@@ -4,7 +4,7 @@
 
 **Skills shown:** live-response triage · network-to-process pivoting · persistence hunting (Run keys, services, scheduled tasks, local accounts) · baseline differential analysis · process ancestry · decoding encoded PowerShell · containment, eradication and verification · ATT&CK mapping · detection engineering
 
-**Reproduce it yourself:** [`kit/`](kit/) plants harmless stand-ins for every implant below, and [`RUNBOOK.md`](RUNBOOK.md) walks through every command in order.
+**Reproduce it yourself:** [`kit/`](kit/) plants harmless stand-ins for every implant below, and [`RUNBOOK.md`](RUNBOOK.md) shows how to set the lab up.
 
 ---
 
@@ -228,4 +228,4 @@ The [`kit/`](kit/) folder plants harmless stand-ins for every implant above. The
 5. Run `.\kit\bonus.ps1 -Part 1`, then later `.\kit\bonus.ps1 -Part 2`, for the PowerShell backdoors.
 6. Run `.\kit\teardown.ps1`, or revert the snapshot.
 
-Full details and safety notes: [`kit/README.md`](kit/README.md). Step-by-step commands: [`RUNBOOK.md`](RUNBOOK.md).
+Full details and safety notes: [`kit/README.md`](kit/README.md). Setup steps: [`RUNBOOK.md`](RUNBOOK.md).
